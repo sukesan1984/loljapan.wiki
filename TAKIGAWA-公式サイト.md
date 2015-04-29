@@ -1,5 +1,5 @@
 # チームTAKIGAWAの公式ページです。
-![](https://dl.dropboxusercontent.com/u/42637664/takky/23.jpg)
+![](https://www.dropbox.com/s/0wdymwhha1qkijy/23.jpg?dl=0)
 ## メンバー
 * Sukesan1984
 * Sinmaikeiji
