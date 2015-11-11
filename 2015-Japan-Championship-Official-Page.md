@@ -7,6 +7,8 @@
 * AIM
 * DW
 
+# 開催場所
+[e-sports square](https://e-sports-square.com/)
 # 集合時間
 # 服装
 # 当日の流れ
