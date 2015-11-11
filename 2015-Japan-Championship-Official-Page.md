@@ -6,3 +6,6 @@
 * TK Warriors
 * AIM
 * DW
+# 集合時間
+# 服装
+# 当日の流れ
